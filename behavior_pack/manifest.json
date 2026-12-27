@@ -4,7 +4,7 @@
 		"name": "Coords+",
 		"description": "pack.description",
 		"uuid": "d8229b46-644e-4c8c-8923-ec145dc9d60d",
-		"version": "1.0.0",
+		"version": "1.0.0-alpha",
 		"min_engine_version": "1.26.30"
 	},
 	"modules": [
@@ -13,7 +13,7 @@
 			"language": "javascript",
 			"entry": "scripts/main.js",
 			"uuid": "a2d061db-54e3-4c99-a133-bcb312bb0ad9",
-			"version": "1.0.0"
+			"version": "1.0.0-alpha"
 		}
 	],
 	"dependencies": [
