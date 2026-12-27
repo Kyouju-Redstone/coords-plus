@@ -1,0 +1,9 @@
+coords_plus.command.copy=座標と向きのコピー画面を開く
+coords_plus.form.title=コピー（全選択してコピー）
+coords_plus.field.position=座標（X Y Z）
+coords_plus.field.rotation=Yaw Pitch
+coords_plus.field.tp=tpコマンド
+coords_plus.setting.position=座標を表示
+coords_plus.setting.rotation=Yaw・Pitchを表示
+coords_plus.setting.facing=方角(Facing)を表示
+pack.description=Coords+のUIです。Created by Kyouju

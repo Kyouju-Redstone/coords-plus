@@ -1,0 +1,110 @@
+{
+	"coords_plus_panel": {
+		"type": "panel",
+		"size": ["100%", "100%"],
+		"controls": [
+			{ "coords_plus_data@hud.coords_plus_data": {} },
+			{
+				"coords_plus_bg": {
+					"type": "image",
+					"texture": "textures/ui/Black",
+					"alpha": 0.6,
+					"layer": 30,
+					"anchor_from": "top_right",
+					"anchor_to": "top_right",
+					"offset": [0, 40],
+					"size": ["100%c + 4px", "100%c + 2px"],
+					"controls": [
+						{
+							"coords_plus_label": {
+								"type": "label",
+								"anchor_from": "center",
+								"anchor_to": "center",
+								"offset": [0, 0],
+								"layer": 2,
+								"color": [1, 1, 1],
+								"shadow": true,
+								"text": "#text",
+								"bindings": [
+									{
+										"binding_type": "view",
+										"source_control_name": "coords_plus_data",
+										"source_property_name": "(#preserved_text - 'coords_plus:')",
+										"target_property_name": "#text"
+									}
+								],
+								"controls": [
+									{
+										"coords_plus_data@hud.coords_plus_data": {}
+									}
+								]
+							}
+						}
+					],
+					"bindings": [
+						{
+							"binding_type": "view",
+							"source_control_name": "coords_plus_data",
+							"resolve_sibling_scope": true,
+							"source_property_name": "(not (#preserved_text = 'coords_plus:'))",
+							"target_property_name": "#visible"
+						}
+					]
+				}
+			}
+		]
+	},
+	"root_panel": {
+		"modifications": [
+			{
+				"array_name": "controls",
+				"operation": "insert_back",
+				"value": [
+					{
+						"coords_plus_panel@hud.coords_plus_panel": {}
+					}
+				]
+			}
+		]
+	},
+	"hud_title_text": {
+		"modifications": [
+			{
+				"array_name": "bindings",
+				"operation": "insert_back",
+				"value": [
+					{
+						"binding_name": "#hud_title_text_string"
+					},
+					{
+						"binding_type": "view",
+						"source_property_name": "((#hud_title_text_string - 'coords_plus:') = #hud_title_text_string)",
+						"target_property_name": "#visible"
+					}
+				]
+			}
+		]
+	},
+	"coords_plus_data": {
+		"type": "panel",
+		"size": [0, 0],
+		"property_bag": {
+			"#preserved_text": "coords_plus:"
+		},
+		"bindings": [
+			{
+				"binding_name": "#hud_title_text_string"
+			},
+			{
+				"binding_name": "#hud_title_text_string",
+				"binding_name_override": "#preserved_text",
+				"binding_condition": "visibility_changed"
+			},
+			{
+				"binding_type": "view",
+				"source_property_name": "(not (#hud_title_text_string = #preserved_text) and not ((#hud_title_text_string - 'coords_plus:') = #hud_title_text_string))",
+				"target_property_name": "#visible"
+			}
+		]
+	}
+}

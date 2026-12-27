@@ -1,0 +1,4 @@
+coords_plus.setting.position=Show position
+coords_plus.setting.rotation=Show yaw and pitch
+coords_plus.setting.facing=Show facing
+pack.description=Adds detailed position and direction info to your screen. Created by Kyouju

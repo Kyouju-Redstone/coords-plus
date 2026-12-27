@@ -1,0 +1,4 @@
+coords_plus.setting.position=座標を表示
+coords_plus.setting.rotation=Yaw・Pitchを表示
+coords_plus.setting.facing=方角(Facing)を表示
+pack.description=座標(小数点第二位まで)と向きの情報を画面に追加します。Created by Kyouju

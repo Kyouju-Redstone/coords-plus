@@ -1,0 +1,9 @@
+coords_plus.command.copy=Open the position copy screen
+coords_plus.form.title=Copy (select all, then copy)
+coords_plus.field.position=Position (X Y Z)
+coords_plus.field.rotation=Yaw Pitch
+coords_plus.field.tp=Teleport command
+coords_plus.setting.position=Show position
+coords_plus.setting.rotation=Show yaw and pitch
+coords_plus.setting.facing=Show facing
+pack.description=UI for Coords+. Created by Kyouju
