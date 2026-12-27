@@ -4,14 +4,14 @@
 		"name": "Coords+ UI",
 		"description": "pack.description",
 		"uuid": "6e69cf1a-3efd-4b5e-ac77-e67689e20efc",
-		"version": [1, 8, 0],
+		"version": [1, 0, 0],
 		"min_engine_version": [1, 26, 30]
 	},
 	"modules": [
 		{
 			"type": "resources",
 			"uuid": "b4a5f2c0-ce52-4f27-956a-69fcd7e8558c",
-			"version": [1, 8, 0]
+			"version": [1, 0, 0]
 		}
 	]
 }
